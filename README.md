@@ -1,4 +1,42 @@
-# React + Vite
+# DayCare Hub - Frontend
+
+## Description
+This project is a frontend daycare website developed as part of an internship. It helps parents find daycare services, view information, and interact with the platform easily.
+
+## Features
+- User-friendly interface  
+- Responsive design  
+- Home and About sections  
+- Information about daycare services  
+- Login and Signup UI  
+
+## Technologies Used
+- HTML  
+- CSS  
+- JavaScript  
+- Vite  
+
+## How to Run
+1. Download or clone the project  
+2. Open the folder in VS Code  
+3. Run the following commands:
+
+npm install  
+npm run dev  
+
+4. Open in browser: http://localhost:5173/
+
+## Future Improvements
+- Add backend functionality  
+- Add user authentication  
+- Add booking system  
+- Add payment feature  
+
+## Author
+Kaveri Gaware  
+
+## Internship Project
+This project was developed during internship for learning frontend development.# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
